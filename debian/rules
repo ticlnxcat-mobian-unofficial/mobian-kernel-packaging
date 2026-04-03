@@ -5,8 +5,8 @@ include /usr/share/dpkg/architecture.mk
 
 srctree ?= .
 
-KVER=x.y
-KVENDOR=vendor
+KVER=6.16
+KVENDOR=sm8150
 KREL=$(KVER)-$(KVENDOR)
 
 ifneq ($(filter cross,$(DEB_BUILD_PROFILES)),)
