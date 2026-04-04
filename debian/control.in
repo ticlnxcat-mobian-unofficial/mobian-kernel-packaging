@@ -13,7 +13,8 @@ Build-Depends:
 # Needed for Rust
  rustc:native (>= 1.78.0),
  bindgen:native (>= 0.65.1),
- rust-src (>= 1.78.0)
+ rust-src (>= 1.78.0),
+ rustfmt (>= 1.78.0)
 Standards-Version: 4.7.3
 Homepage: https://salsa.debian.org/Mobian-team/devices/kernels/@KVENDOR@-linux
 Vcs-Git: https://salsa.debian.org/Mobian-team/devices/kernels/@KVENDOR@-linux.git
