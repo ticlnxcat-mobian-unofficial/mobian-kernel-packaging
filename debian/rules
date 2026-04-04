@@ -35,13 +35,18 @@ debian/%: debian/%.in
 	    -e 's/@KVENDOR@/$(KVENDOR)/g' \
 		$< > $@
 
-CONFIGS= \
+CONFIGS_DEBIAN = \
 	debian.config \
 	debian.arm64.config \
-	mobian.config \
+	mobian.config
+
+CONFIGS_KTREE = \
 	$(KVENDOR).config
 
-CONFIGS := $(foreach config, $(CONFIGS), debian/config/$(config))
+CONFIGS_DEBIAN := $(foreach config, $(CONFIGS_DEBIAN), debian/config/$(config))
+CONFIGS_KTREE := $(foreach config, $(CONFIGS_KTREE), arch/$(DEB_HOST_ARCH)/configs/$(config))
+
+CONFIGS := $(CONFIGS_DEBIAN) $(CONFIGS_KTREE)
 
 .config: $(CONFIGS)
 	cat $(CONFIGS) > .config
