@@ -20,7 +20,7 @@ chipset="$1"
 [ -z "${chipset}" ] && warn "Missing chipset codename string as first script argument"
 
 patch_categories_empty_removed=()
-patch_categories=( "debian-packaging" "${chipset}-pmos" "${chipset}-mobian" "debian" "mobian" )
+patch_categories=( "debian-packaging" "${chipset}-pmos" "${chipset}-mainlining" "${chipset}-mobian" "debian" "mobian" )
 for patch_category in ${patch_categories[@]}; do
     if [ -n "${patch_category}" ]; then
         patch_categories_empty_removed+=( "${patch_category}" )
