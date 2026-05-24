@@ -39,6 +39,7 @@ CONFIGS_DEBIAN = \
 	mobian.config
 
 CONFIGS_KTREE = \
+	defconfig \
 	$(KVENDOR).config
 
 CONFIGS_DEBIAN := $(foreach config, $(CONFIGS_DEBIAN), debian/config/$(config))
