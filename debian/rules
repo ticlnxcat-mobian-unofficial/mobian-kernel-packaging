@@ -36,7 +36,6 @@ debian/%: debian/%.in
 		$< > $@
 
 CONFIGS_DEBIAN = \
-	debian.arm64.config \
 	mobian.config
 
 CONFIGS_KTREE = \
