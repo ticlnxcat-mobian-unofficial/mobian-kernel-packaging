@@ -5,7 +5,7 @@ include /usr/share/dpkg/architecture.mk
 
 srctree ?= .
 
-KVER=6.16
+KVER=7.1
 KVENDOR=sm8150
 KREL=$(KVER)-$(KVENDOR)
 
