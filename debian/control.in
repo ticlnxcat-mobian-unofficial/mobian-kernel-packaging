@@ -14,7 +14,11 @@ Build-Depends:
  rustc:native (>= 1.78.0),
  bindgen:native (>= 0.65.1),
  rust-src (>= 1.78.0),
- rustfmt (>= 1.78.0)
+ rustfmt (>= 1.78.0),
+# Needed for Clang/LLVM kernel builds
+ clang (>= 1:15.0.0),
+ lld,
+ llvm
 Standards-Version: 4.7.3
 Homepage: https://salsa.debian.org/Mobian-team/devices/kernels/@KVENDOR@-linux
 Vcs-Git: https://salsa.debian.org/Mobian-team/devices/kernels/@KVENDOR@-linux.git
